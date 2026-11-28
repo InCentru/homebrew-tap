@@ -4,21 +4,21 @@ cask "incentru" do
 
   on_macos do
     on_arm do
-      sha256 "fd7a979a13eb5a1c0e7331ca550cd46f956e38b3b9d9493ea1873e19f184106a"
+      sha256 "d88114b49c9162f7eb0884821d21acdd1d00bccd7853d3e0d308707cc602ca49"
       url "https://github.com/InCentru/incentru/releases/download/v#{version}/incentru_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "febd7b81ff27cf596553e106b1ab1309834a7746e00a5aad41c26c388df318ec"
+      sha256 "3c5f8ca8bfdd0c131ee95a74bf404e696c1c781297759111fc8a3d100c307b0e"
       url "https://github.com/InCentru/incentru/releases/download/v#{version}/incentru_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "9fa9f23557713173d495e651992dfcc6ac9e879ffe51028d0cfb8852fc87368c"
+      sha256 "86fe6c5b3cbbc97d95efbbb13d0f6a2a4ece52e6cecd4b79ad860f9d8f30dae8"
       url "https://github.com/InCentru/incentru/releases/download/v#{version}/incentru_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "b4516cd1d1946c940b856befa57b57366534f5b71837bf71bdd8091f9b25d96b"
+      sha256 "3cf40c1cc6ba4eb0e7c1f46d75f966ca94cc1e7eaa2cee4f96be407dfe998aaa"
       url "https://github.com/InCentru/incentru/releases/download/v#{version}/incentru_#{version}_linux_amd64.tar.gz"
     end
   end
